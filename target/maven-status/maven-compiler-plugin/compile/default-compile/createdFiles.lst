@@ -1,0 +1,12 @@
+com\agrishield\backend\controller\FarmController.class
+com\agrishield\backend\dto\FarmStatusResponse.class
+com\agrishield\backend\service\FarmCallService$LanguageConfig.class
+com\agrishield\backend\dto\FarmerProfile.class
+com\agrishield\backend\config\CorsConfig.class
+com\agrishield\backend\service\FarmCallService$CallContext.class
+com\agrishield\backend\AgrishieldBackendApplication.class
+com\agrishield\backend\service\FarmService.class
+com\agrishield\backend\service\FarmCallService$CallStatus.class
+com\agrishield\backend\service\FarmCallService.class
+com\agrishield\backend\config\CorsConfig$1.class
+com\agrishield\backend\dto\AnomalyRequest.class

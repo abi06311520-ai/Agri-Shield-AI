@@ -1,0 +1,11 @@
+C:\Users\acer\Downloads\AgriShield-AI-voice-assistant-updated\AgriShield-AI-single-primary\src\main\java\com\agrishield\backend\AgrishieldBackendApplication.java
+C:\Users\acer\Downloads\AgriShield-AI-voice-assistant-updated\AgriShield-AI-single-primary\src\main\java\com\agrishield\backend\config\CorsConfig.java
+C:\Users\acer\Downloads\AgriShield-AI-voice-assistant-updated\AgriShield-AI-single-primary\src\main\java\com\agrishield\backend\controller\FarmController.java
+C:\Users\acer\Downloads\AgriShield-AI-voice-assistant-updated\AgriShield-AI-single-primary\src\main\java\com\agrishield\backend\controller\SensorController.java
+C:\Users\acer\Downloads\AgriShield-AI-voice-assistant-updated\AgriShield-AI-single-primary\src\main\java\com\agrishield\backend\dto\AnomalyRequest.java
+C:\Users\acer\Downloads\AgriShield-AI-voice-assistant-updated\AgriShield-AI-single-primary\src\main\java\com\agrishield\backend\dto\Esp32SensorReading.java
+C:\Users\acer\Downloads\AgriShield-AI-voice-assistant-updated\AgriShield-AI-single-primary\src\main\java\com\agrishield\backend\dto\FarmerProfile.java
+C:\Users\acer\Downloads\AgriShield-AI-voice-assistant-updated\AgriShield-AI-single-primary\src\main\java\com\agrishield\backend\dto\FarmStatusResponse.java
+C:\Users\acer\Downloads\AgriShield-AI-voice-assistant-updated\AgriShield-AI-single-primary\src\main\java\com\agrishield\backend\dto\SensorMonitorResponse.java
+C:\Users\acer\Downloads\AgriShield-AI-voice-assistant-updated\AgriShield-AI-single-primary\src\main\java\com\agrishield\backend\service\FarmCallService.java
+C:\Users\acer\Downloads\AgriShield-AI-voice-assistant-updated\AgriShield-AI-single-primary\src\main\java\com\agrishield\backend\service\FarmService.java
